@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>هشام أردوان للإبداع والحلول الرقمية</title>
+<meta name="description" content="Hisham Ardwan Creative — logos, social media posts, e-invitations, video editing, and more at affordable prices.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800;900&family=Plus+Jakarta+Sans:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16140f;--ink2:#221f18;--gold:#e3a72f;--gold2:#f3c86a;--paper:#fbf7ee;--card:#fff;--line:#e6dcc6;--muted:#6f6858;--font:'Cairo','Tajawal',system-ui,sans-serif;}
+html[lang=en]{--font:'Plus Jakarta Sans','Inter',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font);background:var(--paper);color:var(--ink);line-height:1.7;-webkit-text-size-adjust:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:var(--ink);color:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid #000}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.brand{font-weight:900;font-size:1.05rem;text-decoration:none;color:var(--gold2);margin-inline-end:auto;display:flex;align-items:center;gap:12px}
+.logo{height:48px;width:auto;background:var(--paper);border-radius:10px;padding:4px 10px;font-size:1.2rem;font-weight:900;color:var(--ink);display:grid;place-items:center;min-width:48px}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{text-decoration:none;font-size:.95rem;color:#e9e2d0;transition:color .2s}
+nav a:hover{color:var(--gold2)}
+.lang{display:flex;border:1px solid var(--gold);border-radius:999px;overflow:hidden}
+.lang button{font:inherit;font-size:.85rem;font-weight:600;background:none;border:0;color:var(--gold2);padding:4px 14px;cursor:pointer;transition:.2s}
+.lang button[aria-pressed=true]{background:var(--gold);color:var(--ink)}
+.hero{background:var(--ink);color:#fff;padding:72px 0 0;position:relative;overflow:hidden}
+.hero h1{font-size:clamp(2.2rem,7vw,4.6rem);line-height:1.15;font-weight:900;max-width:15ch}
+.hero p{max-width:52ch;margin-top:20px;color:#d9d1bc;font-size:1.1rem}
+.cta{display:flex;gap:12px;margin-top:30px;flex-wrap:wrap}
+.btn{font:inherit;font-weight:800;border:2px solid var(--gold);background:var(--gold);color:var(--ink);padding:11px 24px;border-radius:10px;cursor:pointer;text-decoration:none;display:inline-block;transition:.2s}
+.btn:hover{background:var(--gold2)}
+.btn.ghost{background:none;color:var(--gold2)}
+.btn.ghost:hover{background:#ffffff14}
+.btn.small{padding:7px 16px;font-size:.85rem;border-radius:8px}
+.weave{height:34px;margin-top:64px;background:linear-gradient(135deg,var(--gold) 25%,transparent 25%) -17px 0/34px 34px,linear-gradient(225deg,var(--gold) 25%,transparent 25%) -17px 0/34px 34px,linear-gradient(315deg,#9c3b24 25%,transparent 25%) 0 0/34px 34px,linear-gradient(45deg,#9c3b24 25%,transparent 25%) 0 0/34px 34px,var(--ink2);}
+section{padding:72px 0}
+h2{font-size:clamp(1.6rem,4vw,2.3rem);font-weight:900;margin-bottom:8px}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:34px}
+.pricing-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
+.price-card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 20px;display:flex;flex-direction:column;align-items:center;text-align:center;gap:10px;position:relative;overflow:hidden;transition:transform .2s,box-shadow .2s,border-color .2s}
+.price-card::before{content:"";position:absolute;inset-inline:0;top:0;height:4px;background:linear-gradient(90deg,var(--gold),#9c3b24);transform:scaleX(0);transform-origin:center;transition:transform .3s}
+.price-card:hover{transform:translateY(-6px);box-shadow:0 10px 28px rgba(0,0,0,.1);border-color:var(--gold)}
+.price-card:hover::before{transform:scaleX(1)}
+.price-icon{width:56px;height:56px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(145deg,#fdf1d4,#f3c86a);font-size:1.7rem;box-shadow:0 4px 12px rgba(227,167,47,.25)}
+.price-card h3{font-size:1rem;font-weight:800;line-height:1.4;min-height:2.8em;display:flex;align-items:center;justify-content:center}
+.price{font-size:1.5rem;font-weight:900;color:var(--ink);line-height:1}
+.price small{font-size:.8rem;font-weight:600;color:var(--muted)}
+.price .from{font-size:.75rem;font-weight:600;color:var(--muted);display:block;margin-bottom:2px}
+.price-card .btn{margin-top:auto;width:100%}
+.price-card.ask .price{font-size:1rem;color:var(--gold)}
+.dark{background:var(--ink);color:#fff}
+.dark .lead{color:#cfc7b2}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.why-item{background:var(--ink2);border:1px solid #3a3428;border-radius:12px;padding:20px;display:flex;align-items:center;gap:14px;transition:transform .2s,border-color .2s}
+.why-item:hover{transform:translateY(-3px);border-color:var(--gold)}
+.why-item .check{flex-shrink:0;width:38px;height:38px;border-radius:50%;background:var(--gold);color:var(--ink);display:grid;place-items:center;font-weight:900;font-size:1.1rem}
+.why-item span{font-weight:700;font-size:.98rem}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{font:inherit;font-size:.9rem;font-weight:600;background:none;border:1px solid #5b5340;color:#e9e2d0;padding:6px 16px;border-radius:999px;cursor:pointer;transition:.2s}
+.filters button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
+.portfolio-card{border-radius:12px;overflow:hidden;position:relative;cursor:pointer;box-shadow:0 4px 15px rgba(0,0,0,.08);background:#e0d8c8;aspect-ratio:1/1;}
+.portfolio-card img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s ease}
+.portfolio-card:hover img{transform:scale(1.05)}
+.portfolio-card[hidden]{display:none}
+.reviews-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.review-form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;display:grid;gap:14px;position:sticky;top:88px}
+.review-form h3{font-size:1.1rem;font-weight:800;border-inline-start:5px solid var(--gold);padding-inline-start:10px;margin-bottom:4px}
+.stars{display:inline-flex;gap:4px;padding:4px 0}
+.stars button{background:none;border:none;font-size:2rem;color:#d6ceb8;cursor:pointer;padding:0;line-height:1;transition:color .15s,transform .15s}
+.stars button.active{color:var(--gold)}
+.stars button:hover{transform:scale(1.15)}
+.reviews-list{display:grid;gap:14px}
+.review-item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;transition:transform .2s}
+.review-item:hover{transform:translateY(-2px)}
+.review-item .head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:4px}
+.review-item .name{font-weight:800}
+.review-item .date{font-size:.82rem;color:var(--muted)}
+.review-item .stars-static{color:var(--gold);letter-spacing:3px;font-size:1.1rem;margin-top:4px}
+.review-item p{margin-top:8px;font-size:.95rem;line-height:1.6;word-wrap:break-word}
+.reviews-empty{background:var(--card);border:1px dashed var(--line);border-radius:12px;padding:34px 20px;text-align:center;color:var(--muted)}
+.reviews-empty .big{font-size:2.2rem;margin-bottom:8px}
+form{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:26px;max-width:640px;display:grid;gap:16px}
+label{font-weight:800;display:grid;gap:6px;font-size:.95rem}
+input,select,textarea{font:inherit;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{border-color:var(--gold);outline:none}
+textarea{min-height:120px;resize:vertical}
+.err{color:#a3281a;font-size:.9rem;min-height:1.2em}
+footer{background:var(--ink);color:#cfc7b2;padding:34px 0;font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
+footer a{color:var(--gold2);text-decoration:none}
+footer a:hover{text-decoration:underline}
+.visitors{display:inline-flex;align-items:center;gap:8px;background:#ffffff10;border:1px solid #3a3428;padding:8px 16px;border-radius:999px;font-size:.9rem}
+.visitors strong{color:var(--gold2);font-variant-numeric:tabular-nums;font-size:1rem}
+dialog{border:0;background:none;padding:0;max-width:95vw;max-height:95vh;overflow:visible;margin:auto}
+dialog::backdrop{background:rgba(0,0,0,0.9)}
+#lightbox-img{max-width:95vw;max-height:90vh;border-radius:8px;display:block;object-fit:contain}
+#lightbox-close{position:absolute;top:-40px;inset-inline-end:0;background:none;border:none;color:white;font-size:2.5rem;cursor:pointer;line-height:1}
+.wa-float{position:fixed;inset-inline-end:20px;bottom:20px;width:60px;height:60px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 20px rgba(37,211,102,.5);z-index:50;transition:transform .2s,box-shadow .2s;animation:wa-pulse 2s infinite;text-decoration:none}
+.wa-float:hover{transform:scale(1.1);box-shadow:0 8px 28px rgba(37,211,102,.7);animation:none}
+.wa-float:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+@keyframes wa-pulse{0%,100%{box-shadow:0 6px 20px rgba(37,211,102,.5),0 0 0 0 rgba(37,211,102,.6)}50%{box-shadow:0 6px 20px rgba(37,211,102,.5),0 0 0 14px rgba(37,211,102,0)}}
+@media (max-width:800px){.reviews-grid{grid-template-columns:1fr}.review-form{position:static}}
+@media (max-width:640px){.wa-float{width:54px;height:54px;inset-inline-end:14px;bottom:14px}.wa-float svg{width:26px;height:26px}nav{order:3;width:100%;gap:14px}.hero{padding-top:44px}.price-card h3{min-height:auto}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.wa-float{animation:none}}
+</style>
+</head>
+<body id="top">
+
+<header>
+  <div class="wrap bar">
+    <a class="brand" href="#top"><span class="logo" data-en="Hisham">هشام</span><span data-en="Hisham Ardwan Creative">هشام أردوان للإبداع</span></a>
+    <nav aria-label="القائمة الرئيسية" data-en-aria-label="Main menu">
+      <a href="#services" data-en="Services &amp; Pricing">الخدمات والأسعار</a>
+      <a href="#why" data-en="Why Me?">لماذا أنا؟</a>
+      <a href="#portfolio" data-en="Portfolio">الأعمال</a>
+      <a href="#reviews" data-en="Reviews">آراء العملاء</a>
+      <a href="#order" data-en="Order Now">اطلب الآن</a>
+    </nav>
+    <div class="lang" role="group" aria-label="اختيار اللغة">
+      <button type="button" data-lang="ar" aria-pressed="true" onclick="setLang('ar')">عربي</button>
+      <button type="button" data-lang="en" aria-pressed="false" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap">
+    <h1 data-en="We build your digital presence with creative flair">نصنع حضورك الرقمي بلمسة إبداعية</h1>
+    <p data-en="Logos, social media posts, e-invitations, video editing, and more — at affordable prices with professional quality.">تصميم شعارات، منشورات سوشيال ميديا، دعوات إلكترونية، مونتاج فيديو، وأكثر — بأسعار مناسبة وجودة احترافية.</p>
+    <div class="cta">
+      <a class="btn" href="#services" data-en="View Pricing">تصفح الأسعار</a>
+      <a class="btn ghost" href="#order" data-en="Start Your Project">ابدأ مشروعك</a>
+    </div>
+  </div>
+  <div class="weave" aria-hidden="true"></div>
+</div>
+
+<section id="services">
+  <div class="wrap">
+    <h2 data-en="Services &amp; Pricing">الخدمات والأسعار</h2>
+    <p class="lead" data-en="🎯 Clear and transparent pricing for all your design and digital needs.">🎯 أسعار واضحة وشفافة لكل احتياجاتك التصميمية والرقمية.</p>
+    <div class="pricing-grid">
+      <div class="price-card"><div class="price-icon">📱</div><h3 data-en="Social Media Post Design">تصميم منشورات السوشيال ميديا</h3><div class="price" data-en='<span class="from">Starting from</span>30 <small>SAR</small>'><span class="from">ابتداءً من</span>30 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card ask"><div class="price-icon">🎨</div><h3 data-en="Logo Design">تصميم شعار (Logo)</h3><div class="price" data-en="On request">حسب الطلب</div><a class="btn small" href="#order" data-en="Contact Us">تواصل معنا</a></div>
+      <div class="price-card"><div class="price-icon">📄</div><h3 data-en="Professional CV Design">تصميم سيرة ذاتية (CV) احترافية</h3><div class="price" data-en="50 <small>SAR</small>">50 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">💳</div><h3 data-en="Business Card Design">تصميم بطاقة عمل (Business Card)</h3><div class="price" data-en="40 <small>SAR</small>">40 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">📰</div><h3 data-en="Flyer / Brochure Design">تصميم فلاير أو بروشور</h3><div class="price" data-en="50 <small>SAR</small>">50 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">🖼️</div><h3 data-en="Banner / Ad Design">تصميم بنر أو إعلان</h3><div class="price" data-en="50 <small>SAR</small>">50 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">💍</div><h3 data-en="E-Wedding Invitations">دعوات زفاف إلكترونية</h3><div class="price" data-en='<span class="from">Starting from</span>80 <small>SAR</small>'><span class="from">ابتداءً من</span>80 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">🎉</div><h3 data-en="Henna / Engagement / Graduation / Birthday Invitations">دعوات حنة، خطوبة، تخرج، عيد ميلاد</h3><div class="price" data-en='<span class="from">Starting from</span>60 <small>SAR</small>'><span class="from">ابتداءً من</span>60 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">🎬</div><h3 data-en="Short Video Editing (Reels - TikTok - Snap)">مونتاج فيديوهات قصيرة (ريلز - تيك توك - سناب)</h3><div class="price" data-en='<span class="from">Starting from</span>50 <small>SAR</small>'><span class="from">ابتداءً من</span>50 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">🎥</div><h3 data-en="Professional Promo Video Editing">مونتاج فيديو إعلاني احترافي</h3><div class="price" data-en='<span class="from">Starting from</span>100 <small>SAR</small>'><span class="from">ابتداءً من</span>100 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">📦</div><h3 data-en="Product Photo &amp; Commercial Ad Design">تصميم صور المنتجات والإعلانات التجارية</h3><div class="price" data-en='<span class="from">Starting from</span>30 <small>SAR</small>'><span class="from">ابتداءً من</span>30 <small>ريال</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+      <div class="price-card"><div class="price-icon">✨</div><h3 data-en="Any Other Custom Design">أي تصميم آخر حسب الطلب</h3><div class="price" data-en='<span class="from">Starting at</span>20 <small>SAR only</small>'><span class="from">بأسعار تبدأ من</span>20 <small>ريال فقط</small></div><a class="btn small" href="#order" data-en="Order Now">اطلب الآن</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="dark">
+  <div class="wrap">
+    <h2 data-en="Why Work With Me?">لماذا تتعامل معي؟</h2>
+    <p class="lead" data-en="✨ Reasons to choose me with confidence.">✨ أسباب تجعلك تختارني بكل ثقة.</p>
+    <div class="why-grid">
+      <div class="why-item"><div class="check">✓</div><span data-en="Affordable Prices">أسعار مناسبة</span></div>
+      <div class="why-item"><div class="check">✓</div><span data-en="Professional Quality">جودة احترافية</span></div>
+      <div class="why-item"><div class="check">✓</div><span data-en="Revisions Until You&#39;re Satisfied">تعديل حتى ترضى عن التصميم</span></div>
+      <div class="why-item"><div class="check">✓</div><span data-en="Fast Delivery">تسليم سريع</span></div>
+      <div class="why-item"><div class="check">✓</div><span data-en="Professional Service &amp; On-Time Delivery">تعامل راقي والتزام بالمواعيد</span></div>
+    </div>
+  </div>
+</section>
+
+<section id="portfolio">
+  <div class="wrap">
+    <h2 data-en="Our Work">أعمالنا</h2>
+    <p class="lead" data-en="A selection of projects we&#39;re proud of.">مختارات من مشاريعنا التي نفخر بها. اضغط على أي صورة لمشاهدتها بالحجم الكامل.</p>
+    <div class="grid" id="workGrid"></div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="wrap">
+    <h2 data-en="Client Reviews">آراء عملائنا</h2>
+    <p class="lead" data-en="Share your experience and help others decide.">شاركنا تجربتك معنا وساعد غيرك على اتخاذ القرار.</p>
+    <div class="reviews-grid">
+      <form id="reviewForm" class="review-form" novalidate>
+        <h3 data-en="Add Your Review">أضف رأيك</h3>
+        <label><span data-en="Your Name">اسمك</span><input type="text" id="rvName" required placeholder="اسمك الكريم" maxlength="60" data-en-placeholder="Your name"></label>
+        <label><span data-en="Your Rating">تقييمك</span>
+          <div class="stars" id="stars" dir="ltr" role="radiogroup">
+            <button type="button" data-v="1" aria-label="نجمة 1">★</button>
+            <button type="button" data-v="2" aria-label="نجمة 2">★</button>
+            <button type="button" data-v="3" aria-label="نجمة 3">★</button>
+            <button type="button" data-v="4" aria-label="نجمة 4">★</button>
+            <button type="button" data-v="5" aria-label="نجمة 5">★</button>
+          </div>
+        </label>
+        <label><span data-en="Your Review">رأيك</span><textarea id="rvText" required placeholder="اكتب تجربتك هنا..." maxlength="600" style="min-height:100px" data-en-placeholder="Write your experience here..."></textarea></label>
+        <div class="err" id="rvErr" role="alert"></div>
+        <button class="btn" type="submit" data-en="Post Review">نشر الرأي</button>
+      </form>
+      <div class="reviews-list" id="reviewsList" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<section id="order" style="background:#f6efe0">
+  <div class="wrap">
+    <h2 data-en="Order Your Service">اطلب خدمتك</h2>
+    <p class="lead" data-en="Fill the form and we&#39;ll get back to you within 24 hours.">املأ النموذج وسنعاود التواصل معك خلال 24 ساعة.</p>
+    <form id="orderForm" novalidate>
+      <label><span data-en="Full Name">الاسم الكامل</span><input type="text" name="name" id="name" required placeholder="أدخل اسمك" data-en-placeholder="Enter your name"></label>
+      <label><span data-en="Email Address">البريد الإلكتروني</span><input type="email" name="email" id="email" required placeholder="example@email.com"></label>
+      <label><span data-en="Service Requested">الخدمة المطلوبة</span>
+        <select name="service" id="service" required>
+          <option value="" data-en="Choose service">اختر الخدمة</option>
+          <option value="social" data-en="Social Media Post Design">تصميم منشورات السوشيال ميديا</option>
+          <option value="logo" data-en="Logo Design">تصميم شعار (Logo)</option>
+          <option value="cv" data-en="Professional CV Design">تصميم سيرة ذاتية (CV)</option>
+          <option value="bizcard" data-en="Business Card Design">تصميم بطاقة عمل</option>
+          <option value="flyer" data-en="Flyer / Brochure Design">تصميم فلاير أو بروشور</option>
+          <option value="banner" data-en="Banner / Ad Design">تصميم بنر أو إعلان</option>
+          <option value="wedding" data-en="E-Wedding Invitations">دعوات زفاف إلكترونية</option>
+          <option value="invites" data-en="Henna / Engagement / Graduation / Birthday Invitations">دعوات حنة / خطوبة / تخرج / عيد ميلاد</option>
+          <option value="reels" data-en="Short Video Editing (Reels - TikTok - Snap)">مونتاج فيديوهات قصيرة</option>
+          <option value="promo" data-en="Professional Promo Video Editing">مونتاج فيديو إعلاني احترافي</option>
+          <option value="products" data-en="Product Photo &amp; Commercial Ad Design">تصميم صور المنتجات والإعلانات التجارية</option>
+          <option value="other" data-en="Any Other Custom Design">أي تصميم آخر حسب الطلب</option>
+        </select>
+      </label>
+      <label><span data-en="Project Details">تفاصيل المشروع</span><textarea name="details" id="details" placeholder="اشرح لنا فكرتك..." data-en-placeholder="Tell us your idea..."></textarea></label>
+      <div class="err" id="formErr" role="alert"></div>
+      <button class="btn" type="submit" data-en="Send Request">إرسال الطلب</button>
+    </form>
+  </div>
+</section>
+
+<footer id="contact">
+  <div class="wrap">
+    <div><strong style="color:var(--gold2)" data-en="Hisham Ardwan Creative &amp; Digital Solutions">هشام أردوان للإبداع والحلول الرقمية</strong><br><span data-en="© 2024 All rights reserved.">© 2024 جميع الحقوق محفوظة.</span></div>
+    <div class="visitors" title="عدد الزوار">👁️ <span data-en="Visitors:">عدد الزوار:</span> <strong id="visitorCount">—</strong></div>
+    <div>💬 <span data-en="WhatsApp:">واتساب:</span> <a href="https://wa.me/249127626486" target="_blank" rel="noopener" dir="ltr">+249 12 762 6486</a></div>
+  </div>
+</footer>
+
+<dialog id="lightbox" onclick="if(event.target===this) closeLightbox()">
+  <button id="lightbox-close" onclick="closeLightbox()" aria-label="إغلاق">&times;</button>
+  <img id="lightbox-img" src="" alt="عرض الصورة">
+</dialog>
+
+<a href="https://wa.me/249127626486" class="wa-float" target="_blank" rel="noopener" aria-label="تواصل معنا عبر واتساب">
+  <svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><path fill="#fff" d="M16 3C9.4 3 4 8.4 4 15c0 2.6.8 5 2.2 7L4 29l7.2-2.1c1.9 1.1 4.1 1.7 6.5 1.7h.3C24.6 28.6 30 23.2 30 16.6 30 9.9 24.7 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-4.3 1.3 1.3-4.2-.3-.4c-1.2-1.8-1.9-3.9-1.9-6.1C4.6 9.4 9.7 4.7 16 4.7c6.3 0 11.4 5.3 11.4 11.9 0 6.6-5.1 9.7-11.4 9.7zm6.5-8.9c-.4-.2-2.2-1.1-2.6-1.2-.4-.1-.6-.2-.9.2-.3.4-1 1.2-1.2 1.5-.2.2-.4.3-.8.1-.4-.2-1.7-.6-3.2-2-1.2-1-2-2.3-2.2-2.7-.2-.4 0-.6.2-.8.2-.2.4-.5.6-.7.2-.2.3-.4.4-.7.1-.3 0-.5 0-.7-.1-.2-.9-2.1-1.2-2.9-.3-.8-.6-.7-.9-.7h-.8c-.3 0-.7.1-1 .5-.4.4-1.4 1.3-1.4 3.2 0 1.9 1.4 3.7 1.6 4 .2.2 2.7 4.2 6.6 5.9.9.4 1.6.6 2.2.8.9.3 1.7.2 2.4.1.7-.1 2.2-.9 2.5-1.8.3-.9.3-1.6.2-1.8-.1-.2-.3-.2-.6-.4z"/></svg>
+</a>
+
+<script>
+/* ==========================================================
+   🔴🔴🔴  هنا المكان الوحيد الذي ستعدله  🔴🔴🔴
+   ضع روابط صورك العشر بين الأقواس [ ] بالأسفل.
+   كل رابط بين علامتي تنصيص ' ' متبوعاً بفاصلة ,
+   ========================================================== */
+const PORTFOLIO_IMAGES = [
+  // 'https://i.imgur.com/xxxxxx1.jpg',
+  // 'https://i.imgur.com/xxxxxx2.jpg',
+  // 'https://i.imgur.com/xxxxxx3.jpg',
+  // 'https://i.imgur.com/xxxxxx4.jpg',
+  // 'https://i.imgur.com/xxxxxx5.jpg',
+  // 'https://i.imgur.com/xxxxxx6.jpg',
+  // 'https://i.imgur.com/xxxxxx7.jpg',
+  // 'https://i.imgur.com/xxxxxx8.jpg',
+  // 'https://i.imgur.com/xxxxxx9.jpg',
+  // 'https://i.imgur.com/xxxxxx10.jpg',
+];
+/* ========================================================== */
+
+(function(){
+  'use strict';
+  let currentLang = 'ar';
+  let currentRating = 0;
+
+  const MSGS = {
+    ar:{orderSuccess:'✅ تم إرسال طلبك بنجاح! سنتواصل معك قريباً.',orderName:'⚠️ يرجى إدخال الاسم.',orderEmail:'⚠️ يرجى إدخال بريد إلكتروني صحيح.',orderService:'⚠️ يرجى اختيار الخدمة.',rvName:'⚠️ يرجى إدخال اسمك.',rvRating:'⚠️ يرجى اختيار تقييم بالنجوم.',rvText:'⚠️ يرجى كتابة رأيك.',rvSuccess:'✅ شكراً لك! تم نشر رأيك.',emptyReviews:'كن أول من يشارك رأيه!',noPortfolio:'لا توجد أعمال مضافة بعد.'},
+    en:{orderSuccess:'✅ Request sent!',orderName:'⚠️ Enter your name.',orderEmail:'⚠️ Valid email required.',orderService:'⚠️ Choose a service.',rvName:'⚠️ Enter your name.',rvRating:'⚠️ Select a rating.',rvText:'⚠️ Write your review.',rvSuccess:'✅ Posted!',emptyReviews:'Be the first to review!',noPortfolio:'No work added yet.'}
+  };
+  const t = k => MSGS[currentLang][k];
+
+  const savedHtml=new Map(),savedPh=new Map(),savedAr=new Map(),savedTi=new Map();
+  function captureOriginals(){
+    document.querySelectorAll('[data-en]').forEach(el=>savedHtml.set(el,el.innerHTML));
+    document.querySelectorAll('[data-en-placeholder]').forEach(el=>savedPh.set(el,el.getAttribute('placeholder')));
+    document.querySelectorAll('[data-en-aria-label]').forEach(el=>savedAr.set(el,el.getAttribute('aria-label')));
+    document.querySelectorAll('[data-en-title]').forEach(el=>savedTi.set(el,el.getAttribute('title')));
+  }
+  function applyTranslations(lang){
+    const isEn=lang==='en';
+    savedHtml.forEach((o,el)=>{el.innerHTML=isEn?el.getAttribute('data-en'):o;});
+    savedPh.forEach((o,el)=>{el.setAttribute('placeholder',isEn?el.getAttribute('data-en-placeholder'):o);});
+    savedAr.forEach((o,el)=>{el.setAttribute('aria-label',isEn?el.getAttribute('data-en-aria-label'):o);});
+    savedTi.forEach((o,el)=>{el.setAttribute('title',isEn?el.getAttribute('data-en-title'):o);});
+  }
+  function setLang(lang){
+    if(lang!=='ar'&&lang!=='en')lang='ar';
+    currentLang=lang;
+    const isEn=lang==='en';
+    document.documentElement.lang=lang;
+    document.documentElement.dir=isEn?'ltr':'rtl';
+    document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+    applyTranslations(lang);
+    document.title=isEn?'Hisham Ardwan Creative':'هشام أردوان للإبداع والحلول الرقمية';
+    try{localStorage.setItem('hisham_lang',lang);}catch(e){}
+    renderReviews();
+  }
+  window.setLang=setLang;
+
+  /* Portfolio */
+  function renderPortfolio(){
+    const grid=document.getElementById('workGrid');
+    grid.innerHTML='';
+    if(!PORTFOLIO_IMAGES.length){
+      grid.innerHTML='<p style="grid-column:1/-1;text-align:center;color:var(--muted);padding:40px;">'+t('noPortfolio')+'</p>';
+      return;
+    }
+    PORTFOLIO_IMAGES.forEach((url,i)=>{
+      const card=document.createElement('div');
+      card.className='portfolio-card';
+      const img=document.createElement('img');
+      img.src=url;
+      img.alt='عمل '+(i+1);
+      img.loading='lazy';
+      img.onerror=()=>{card.style.background='#ddd';img.style.display='none';};
+      card.appendChild(img);
+      card.onclick=()=>openLightbox(url);
+      grid.appendChild(card);
+    });
+  }
+  function openLightbox(src){
+    document.getElementById('lightbox-img').src=src;
+    document.getElementById('lightbox').showModal();
+  }
+  function closeLightbox(){document.getElementById('lightbox').close();}
+  window.openLightbox=openLightbox;
+  window.closeLightbox=closeLightbox;
+
+  /* Order form */
+  document.getElementById('orderForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    const name=document.getElementById('name').value.trim();
+    const email=document.getElementById('email').value.trim();
+    const service=document.getElementById('service').value;
+    const err=document.getElementById('formErr');
+    err.textContent='';err.style.color='#a3281a';
+    if(!name){err.textContent=t('orderName');return;}
+    if(!email||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){err.textContent=t('orderEmail');return;}
+    if(!service){err.textContent=t('orderService');return;}
+    err.style.color='#2a7a2a';
+    err.textContent=t('orderSuccess');
+    setTimeout(()=>{err.textContent='';},5000);
+    this.reset();
+  });
+
+  /* Reviews */
+  function loadReviews(){try{return JSON.parse(localStorage.getItem('hisham_reviews_v1')||'[]');}catch{return[];}}
+  function saveReviews(l){try{localStorage.setItem('hisham_reviews_v1',JSON.stringify(l));}catch(e){}}
+  function renderStars(n){document.querySelectorAll('#stars button').forEach((b,i)=>b.classList.toggle('active',i<n));}
+  document.querySelectorAll('#stars button').forEach((btn,idx)=>{
+    btn.addEventListener('mouseenter',()=>renderStars(idx+1));
+    btn.addEventListener('mouseleave',()=>renderStars(currentRating));
+    btn.addEventListener('click',()=>{currentRating=idx+1;renderStars(currentRating);});
+  });
+  function renderReviews(){
+    const list=loadReviews();
+    const c=document.getElementById('reviewsList');
+    c.innerHTML='';
+    if(!list.length){
+      const e=document.createElement('div');
+      e.className='reviews-empty';
+      e.innerHTML='<div class="big">✨</div><p>'+t('emptyReviews')+'</p>';
+      c.appendChild(e);
+      return;
+    }
+    const locale=currentLang==='en'?'en-US':'ar-EG';
+    list.slice().reverse().forEach(r=>{
+      const el=document.createElement('div');
+      el.className='review-item';
+      const head=document.createElement('div');
+      head.className='head';
+      const n=document.createElement('span');n.className='name';n.textContent=r.name;
+      const d=document.createElement('span');d.className='date';
+      try{d.textContent=new Date(r.date).toLocaleDateString(locale);}catch(e){}
+      head.appendChild(n);head.appendChild(d);
+      const s=document.createElement('div');s.className='stars-static';
+      const rt=Math.max(0,Math.min(5,parseInt(r.rating,10)||0));
+      s.textContent='★'.repeat(rt)+'☆'.repeat(5-rt);
+      const p=document.createElement('p');p.textContent=r.text;
+      el.appendChild(head);el.appendChild(s);el.appendChild(p);
+      c.appendChild(el);
+    });
+  }
+  document.getElementById('reviewForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    const name=document.getElementById('rvName').value.trim();
+    const text=document.getElementById('rvText').value.trim();
+    const err=document.getElementById('rvErr');
+    err.textContent='';err.style.color='#a3281a';
+    if(!name){err.textContent=t('rvName');return;}
+    if(!currentRating){err.textContent=t('rvRating');return;}
+    if(!text){err.textContent=t('rvText');return;}
+    const list=loadReviews();
+    list.push({name,rating:currentRating,text,date:Date.now()});
+    saveReviews(list);
+    renderReviews();
+    this.reset();currentRating=0;renderStars(0);
+    err.style.color='#2a7a2a';
+    err.textContent=t('rvSuccess');
+    setTimeout(()=>{err.textContent='';err.style.color='#a3281a';},4000);
+  });
+
+  /* Visitor counter */
+  async function initVisitorCounter(){
+    const el=document.getElementById('visitorCount');
+    if(!el)return;
+    try{
+      const res=await fetch('https://api.counterapi.dev/v1/hisham-ardwan-creative/site-visits/up',{cache:'no-store'});
+      if(!res.ok)throw new Error();
+      const data=await res.json();
+      if(data&&typeof data.count==='number'){el.textContent=data.count.toLocaleString('en-US');return;}
+      throw new Error();
+    }catch(e){
+      let n=parseInt(localStorage.getItem('hisham_visits')||'0',10)+1;
+      try{localStorage.setItem('hisham_visits',n);}catch(_){}
+      el.textContent=n.toLocaleString('en-US');
+    }
+  }
+
+  /* Smooth scroll */
+  document.querySelectorAll('nav a[href^="#"]').forEach(a=>{
+    a.addEventListener('click',function(e){
+      e.preventDefault();
+      const t=document.querySelector(this.getAttribute('href'));
+      if(t)t.scrollIntoView({behavior:'smooth',block:'start'});
+    });
+  });
+
+  captureOriginals();
+  renderPortfolio();
+  try{
+    const saved=localStorage.getItem('hisham_lang');
+    if(saved==='en')setLang('en');else renderReviews();
+  }catch(e){renderReviews();}
+  initVisitorCounter();
+})();
+</script>
+</body>
+</html>
